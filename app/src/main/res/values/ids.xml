@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="spinner_languages" type="id" />
+    <item name="spinner_country" type="id" />
+    <item name="spinner_toCountry" type="id" />
+    <item name="editTextAmount" type="id" />
+    <item name="textViewConvertedCurrency" type="id" />
+    <item name="buttonConvert" type="id" />
+</resources>

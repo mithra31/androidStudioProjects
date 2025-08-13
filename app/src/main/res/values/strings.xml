@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string-array name="Country">
+        <item>USD(USA)</item>
+        <item>INR(INDIA)</item>
+        <item>AUD(AUSTRALIA)</item>
+        <item>BRL(BRAZIL)</item>
+        <item>BGL(BULGARIA)</item>
+        <item>CAD(CANADA)</item>
+        <item>CNY(CHINA)</item>
+        <item>HRK(CROATIA)</item>
+        <item>EUR(EUROZONE)</item>
+        <item>JPY(JAPAN)</item>
+    </string-array>
+
+    <string-array name="toCountry">
+        <item>INR(INDIA)</item>
+        <item>USD(USA)</item>
+        <item>AUD(AUSTRALIA)</item>
+        <item>BRL(BRAZIL)</item>
+        <item>BGL(BULGARIA)</item>
+        <item>CAD(CANADA)</item>
+        <item>CNY(CHINA)</item>
+        <item>HRK(CROATIA)</item>
+        <item>EUR(EUROZONE)</item>
+        <item>JPY(JAPAN)</item>
+    </string-array>
+</resources>
